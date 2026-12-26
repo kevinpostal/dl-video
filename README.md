@@ -2,7 +2,7 @@
 
 A TUI for downloading videos. Built with [Textual](https://textual.textualize.io/).
 
-![demo](demo.gif)
+![dl-video downloading and converting a video](https://cdn.jsdelivr.net/gh/kevinpostal/dl-video@main/demo.gif)
 
 ## What it does
 

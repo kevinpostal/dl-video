@@ -1,5 +1,8 @@
 # VHS tape file for dl-video demo
-# Run: vhs demo.tape
+# Run: make demo
+#
+# The video is Big Buck Bunny (Blender Foundation, CC BY 3.0), so the
+# recording is safe to publish.
 
 Output demo.gif
 
@@ -7,37 +10,23 @@ Set FontSize 14
 Set Width 1200
 Set Height 800
 Set Theme "Catppuccin Mocha"
+Set Framerate 15
+Set PlaybackSpeed 2.5
 
 Type "make run"
 Enter
-Sleep 1.5s
+Sleep 4s
 
-# Type a URL
-Type@50ms "https://www.youtube.com/watch?v=IBRL7D0wcXM"
-Sleep 500ms
-
-# Submit to start download
+# Enter a URL as fast as a paste, then submit to start the download
+Type@8ms "https://archive.org/details/BigBuckBunny_124"
 Enter
 Sleep 1s
 
-# Watch the download progress and speed graph
-Sleep 15s
-
-# Click on History tab (Tab key)
-Tab
-Tab
-Sleep 500ms
-
-# Click on the info icon (i) for the first entry
-Type "i"
-Sleep 2s
-
-# Close the info modal
-Escape
-Sleep 500ms
+# Watch the download progress, the speed graph and the start of the conversion
+Sleep 45s
 
 # Quit the app
 Escape
-Sleep 300ms
+Sleep 1s
 Escape
 Sleep 500ms
